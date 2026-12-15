@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail, MapPin, Menu, X, Code2, Network, Cpu, GraduationCap, BriefcaseBusiness, ExternalLink, Terminal, Wrench, CheckCircle2 } from 'lucide-react'
+import { ArrowDownRight, ArrowUpRight, Github, Linkedin, Mail, MapPin, Menu, X, Code2, Network, Cpu, GraduationCap, BriefcaseBusiness, ExternalLink, Terminal, Wrench, CheckCircle2, Download } from 'lucide-react'
 
 const projects = [
   { n:'01', title:'Digital School Magazine', type:'Web platform', desc:'A digital publishing platform built for a school community, with structured content management and a modern responsive interface.', stack:['Next.js','Prisma','SQLite'], image:'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1100&q=85' },
@@ -45,13 +45,13 @@ function App(){
           <div className="availability"><span className="pulse-dot"/> COMPUTER TECHNOLOGY GRADUATE <span className="line"/></div>
           <h1>Turning ideas<br/>into <em>working</em><br/>technology<span className="green-dot">.</span></h1>
           <p className="hero-lead">I'm Alex Hamisi Charo — a developer and hands-on technologist working across software, networks and electronics.</p>
-          <div className="hero-actions"><a className="button-primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a><a className="button-quiet" href="#contact">Get in touch <ArrowDownRight size={17}/></a></div>
+          <div className="hero-actions"><a className="button-primary" href="#projects">Explore my work <ArrowUpRight size={17}/></a><a className="button-quiet" href="#contact">Get in touch <ArrowDownRight size={17}/></a><a className="button-cv" href="/Alex-Hamisi-Charo-CV.pdf" download><Download size={16}/> Download CV</a></div>
           <div className="hero-meta"><span><MapPin size={14}/> Kenya</span><span className="meta-divider"/><span>B.Sc. Computer Technology</span></div>
         </div>
         <div className="hero-visual">
           <div className="visual-grid"/>
           <div className="visual-orbit orbit-one"/><div className="visual-orbit orbit-two"/>
-          <div className="visual-core"><div className="core-top">FIELD NOTES <span>/// 2026</span></div><div className="core-symbol"><Terminal size={54} strokeWidth={1.1}/></div><div className="core-code"><span>const</span> alex = {'{'}<br/><i>build</i>: "with purpose",<br/><i>focus</i>: ["software", "systems"],<br/><i>mode</i>: "always learning"<br/>{'}'}</div></div>
+          <div className="portrait-frame hero-portrait"><img src="/alex-hamisi-charo.jpg" alt="Alex Hamisi Charo, Computer Technology graduate"/><div className="portrait-caption"><span>ALEX HAMISI CHARO</span><small>DEVELOPER · ICT · ELECTRONICS</small></div></div>
           <div className="float-label label-top"><span className="tiny-square"/> SOFTWARE ENGINEERING</div>
           <div className="float-label label-bottom">HARDWARE <b>+</b> NETWORKS</div>
           <div className="visual-index">01 <span>/</span> 04</div>
@@ -63,7 +63,7 @@ function App(){
 
       <section className="section-wrap content-section" id="about">
         <SectionTitle eyebrow="01 / ABOUT ME" title={<>More than just<br/><em>writing code.</em></>} copy="I enjoy understanding how technology works from the inside out — from the interface a person uses to the hardware and infrastructure that make it possible."/>
-        <div className="about-grid"><div className="about-main"><p className="large-copy">My background in Computer Technology gives me a broad view of problem-solving. I can move between building a web application, troubleshooting a network, supporting users and diagnosing electronics.</p><p>I'm a graduate of Maseno University's School of Computing and Informatics. During my ICT attachment at Waa Boys High School, I gained practical experience supporting school systems, managing ICT assets and helping maintain the technology that staff and students rely on.</p><p>I also work independently on mobile motherboard repair, combining careful diagnostics with hands-on electronics skills.</p><a className="text-link" href="mailto:alexcharo39@gmail.com">Have a project in mind? <ArrowUpRight size={16}/></a></div>
+        <div className="about-grid"><div className="about-photo"><img src="/alex-hamisi-charo.jpg" alt="Alex Hamisi Charo in a professional suit"/><span>COMPUTER TECHNOLOGY · 2026</span></div><div className="about-main"><p className="large-copy">My background in Computer Technology gives me a broad view of problem-solving. I can move between building a web application, troubleshooting a network, supporting users and diagnosing electronics.</p><p>I'm a graduate of Maseno University's School of Computing and Informatics. During my ICT attachment at Waa Boys High School, I gained practical experience supporting school systems, managing ICT assets and helping maintain the technology that staff and students rely on.</p><p>I also work independently on mobile motherboard repair, combining careful diagnostics with hands-on electronics skills.</p><div className="about-links"><a className="text-link" href="mailto:alexcharo39@gmail.com">Have a project in mind? <ArrowUpRight size={16}/></a><a className="text-link" href="/Alex-Hamisi-Charo-CV.pdf" download>Download my CV <Download size={16}/></a></div></div>
           <div className="about-facts"><div className="fact"><span className="fact-number">01</span><div><b>Computer Technology</b><small>Maseno University · 2026</small></div></div><div className="fact"><span className="fact-number">02</span><div><b>ICT Attachment</b><small>Waa Boys High School</small></div></div><div className="fact"><span className="fact-number">03</span><div><b>Independent Technician</b><small>Mobile motherboard repair</small></div></div><div className="fact"><span className="fact-number">04</span><div><b>Certificate of Appreciation</b><small>Waa Boys High School</small></div></div></div>
         </div>
       </section>
