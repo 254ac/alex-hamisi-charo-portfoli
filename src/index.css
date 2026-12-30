@@ -11,3 +11,58 @@
 @media(max-width:850px){.hero{padding-inline:5vw;gap:3vw;min-height:650px}.hero h1{font-size:clamp(65px,10vw,95px)}.hero-right{height:460px}.portrait-wrap{height:420px}.section{padding-inline:5vw}.about{gap:5vw}.project-visual{height:330px!important}.proof-strip{padding-inline:6vw;grid-template-columns:repeat(3,1fr)}.proof-strip>p{grid-column:1/-1;margin:8px 0 0}.approach{gap:5vw}}
 @media(max-width:640px){.nav{height:68px;padding-inline:22px}.menu{display:block}.nav-items{display:none;position:absolute;top:67px;left:0;right:0;background:var(--paper);padding:15px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-items.show{display:flex}.nav-items>a{padding:14px 0;border-bottom:1px solid var(--line)}.nav-items .nav-cta{justify-content:center;margin-top:12px;padding:13px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:60px 22px 35px;gap:24px;min-height:0}.kicker{font-size:8px;flex-wrap:wrap}.hero h1{font-size:clamp(65px,17vw,95px);margin:35px 0 22px}.hero-intro{font-size:14px}.hero-links{gap:18px;flex-wrap:wrap}.primary{padding:15px}.hero-bottom{margin-top:45px;font-size:7px}.hero-right{height:420px;margin:8px 8px 0 0}.portrait-wrap{width:78%;height:385px;box-shadow:12px 12px 0 var(--blue)}.hero-right:before{width:310px;height:310px;right:0;top:55px}.side-note{right:-14px;font-size:7px}.statement{padding:38px 24px;display:block}.statement>span{display:block;margin-bottom:17px}.statement p{font-size:26px}.proof-strip{padding:28px 22px;gap:12px}.proof-strip strong{font-size:34px}.proof-strip small{font-size:7px;letter-spacing:.6px}.proof-strip>div{min-height:58px}.section{padding:82px 22px}.section-head{align-items:flex-start;gap:15px;flex-direction:column;margin-bottom:34px}.section-head h2,.about-title h2{font-size:52px}.head-note{text-align:left}.work-grid{grid-template-columns:1fr;gap:38px}.work-card:nth-child(even){margin-top:0}.project-visual{height:280px!important;padding:14px}.car-headline,.sav-title{font-size:35px}.car-shape{top:52%;width:70%}.mag-layout{left:20px;right:20px;top:105px;bottom:45px}.mag-feature{padding:14px}.mag-feature strong{font-size:27px}.mag-side{font-size:7px}.ai-chat{left:20px;right:20px;top:105px;bottom:45px;padding:14px}.ai-chat p{font-size:17px}.visual-index{bottom:13px;right:16px}.work-title h3{font-size:23px}.about{grid-template-columns:1fr;gap:20px}.about-content{padding-top:0}.about-lead{font-size:21px}.discipline{gap:8px}.discipline>div{min-height:135px;padding:14px 9px}.discipline b{font-size:12px}.discipline span{font-size:9px}.education{gap:10px}.approach{grid-template-columns:1fr;gap:30px}.approach-intro h2{font-size:52px}.contact{padding:78px 24px 45px}.contact h2{font-size:clamp(65px,17vw,90px);margin:30px 0 38px}.contact-row{align-items:flex-start;flex-direction:column}.socials{margin-top:10px}.contact:after{font-size:65px;bottom:-15px}footer{padding:22px;gap:15px;flex-wrap:wrap}footer>span{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+/* Portfolio refinement — clearer case-study hierarchy and considered interaction */
+::selection{background:var(--lime);color:var(--ink)}
+.nav{transition:box-shadow .25s}
+.nav:has(.nav-items.show){box-shadow:0 12px 30px #151b3510}
+.hero h1{max-width:760px;text-wrap:balance}
+.hero-intro{max-width:445px}
+.portrait-wrap{transition:transform .55s cubic-bezier(.2,.8,.2,1),box-shadow .55s}
+.portrait-wrap:hover{transform:rotate(0deg) translateY(-5px);box-shadow:25px 25px 0 var(--blue)}
+.work-card{min-width:0}
+.project-visual{isolation:isolate;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.work-card:hover .project-visual{transform:translateY(-6px);box-shadow:0 22px 45px #172b2420}
+.project-visual .visual-art{transition:transform .65s cubic-bezier(.2,.8,.2,1)}
+.work-card:hover .visual-art{transform:scale(1.025)}
+.work-info{position:relative}
+.work-title{gap:18px}
+.work-title h3{line-height:1.12}
+.project-visit{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;font:700 8px 'Space Grotesk';letter-spacing:1.1px;color:var(--blue);border-bottom:1px solid #3559f555;padding:0 0 5px;transition:gap .2s,color .2s}
+.project-visit:hover{gap:12px;color:var(--orange)}
+.project-detail{display:grid;grid-template-columns:105px 1fr;gap:12px;align-items:start;margin-top:19px;padding-top:14px;border-top:1px solid var(--line)}
+.project-detail span{font:700 8px 'Space Grotesk';letter-spacing:1.1px;color:#a0a99f}
+.project-detail b{font:500 11px/1.6 'DM Sans';color:#4f6257}
+.work-stack{margin-top:17px}
+.work-card:nth-child(even) .project-detail{border-color:#e1e5dc}
+.section-head{position:relative}
+.section-head:after{content:"";width:46px;height:4px;background:var(--orange);position:absolute;left:0;bottom:-24px}
+.about-content{min-width:0}
+.discipline>div{transition:transform .25s,background .25s,border-color .25s}
+.discipline>div:hover{transform:translateY(-4px);background:#e5eddf;border-color:var(--orange)}
+.skill-cloud span{transition:background .2s,border-color .2s,color .2s}
+.skill-cloud span:hover{background:var(--ink);border-color:var(--ink);color:white}
+.approach-steps article{transition:padding .25s}
+.approach-steps article:hover{padding-left:9px}
+.contact{isolation:isolate}
+.mail-link{transition:gap .2s}
+.mail-link:hover{gap:22px}
+.socials a{transition:transform .2s,color .2s}
+.socials a:hover{transform:translateY(-3px);color:var(--blue)}
+footer a:last-child{transition:color .2s}
+footer a:last-child:hover{color:var(--lime)}
+@media(max-width:640px){
+ .hero h1{letter-spacing:-.085em}
+ .project-visit{font-size:7px}
+ .project-detail{grid-template-columns:84px 1fr;gap:8px}
+ .project-detail b{font-size:10px}
+ .work-title{align-items:flex-start}
+ .work-title h3{max-width:70%}
+ .project-visual{transition:none}
+ .work-card:hover .project-visual{transform:none;box-shadow:none}
+ .portrait-wrap:hover{transform:rotate(1.5deg);box-shadow:12px 12px 0 var(--blue)}
+}
+@media(prefers-reduced-motion:reduce){
+ .portrait-wrap,.project-visual,.visual-art,.discipline>div,.approach-steps article,.mail-link,.socials a{transition:none!important}
+}
