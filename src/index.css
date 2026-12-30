@@ -66,3 +66,14 @@ footer a:last-child:hover{color:var(--lime)}
 @media(prefers-reduced-motion:reduce){
  .portrait-wrap,.project-visual,.visual-art,.discipline>div,.approach-steps article,.mail-link,.socials a{transition:none!important}
 }
+
+
+/* Signature motion band */
+.craft-ticker{overflow:hidden;background:var(--blue);color:#fff;padding:17px 0;border-top:1px solid #ffffff20;border-bottom:1px solid #ffffff20;transform:rotate(-1deg) scale(1.015);margin:12px 0 30px;position:relative;z-index:3}
+.ticker-track{width:max-content;display:flex;align-items:center;gap:34px;animation:portfolioTicker 34s linear infinite}
+.ticker-track span{font:700 11px 'Space Grotesk';letter-spacing:2px;white-space:nowrap}
+.ticker-track i{font-style:normal;color:var(--lime);font-size:18px}
+@keyframes portfolioTicker{to{transform:translateX(-50%)}}
+.craft-ticker:hover .ticker-track{animation-play-state:paused}
+@media(max-width:640px){.craft-ticker{margin:0 0 12px;padding:14px 0}.ticker-track{gap:24px}.ticker-track span{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}}
